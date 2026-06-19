@@ -1,8 +1,52 @@
-# React + Vite
+# E-Commerce Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+This is the frontend of an E-Commerce Web Application developed using ReactJS and Vite. The application allows users to browse products, add products, update product information, and interact with a responsive user interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+
+* ReactJS
+* JavaScript
+* Vite
+* CSS
+* Axios
+
+## Features
+
+* View Products
+* Add Products
+* Update Products
+* Delete Products
+* Product Image Display
+* Responsive Design
+
+## Project Structure
+
+src
+├── components
+├── assets
+├── App.jsx
+├── main.jsx
+
+## Installation
+
+1. Clone the repository
+
+git clone <repository-url>
+
+2. Install dependencies
+
+npm install
+
+3. Run the application
+
+npm run dev
+
+## Backend
+
+This frontend communicates with a Spring Boot backend using REST APIs.
+
+## Author
+
+Santhosh V
